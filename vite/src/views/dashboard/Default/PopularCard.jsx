@@ -15,16 +15,16 @@ import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
 
 // project imports
-import BajajAreaChartCard from './BajajAreaChartCard';
 import MainCard from 'ui-component/cards/MainCard';
 import SkeletonPopularCard from 'ui-component/cards/Skeleton/PopularCard';
 import { gridSpacing } from 'store/constant';
+import NextMaintenanceCard from './NextMaintenanceCard';
 
 // assets
 import ChevronRightOutlinedIcon from '@mui/icons-material/ChevronRightOutlined';
 import MoreHorizOutlinedIcon from '@mui/icons-material/MoreHorizOutlined';
-import KeyboardArrowUpOutlinedIcon from '@mui/icons-material/KeyboardArrowUpOutlined';
-import KeyboardArrowDownOutlinedIcon from '@mui/icons-material/KeyboardArrowDownOutlined';
+import EngineeringIcon from '@mui/icons-material/Engineering';
+import ComputerIcon from '@mui/icons-material/Computer';
 
 export default function PopularCard({ isLoading }) {
   const [anchorEl, setAnchorEl] = React.useState(null);
@@ -46,7 +46,7 @@ export default function PopularCard({ isLoading }) {
           <CardContent>
             <Stack sx={{ gap: gridSpacing }}>
               <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
-                <Typography variant="h4">Popular Stocks</Typography>
+                <Typography variant="h4">Maintenances</Typography>
                 <IconButton size="small" sx={{ mt: -0.625 }}>
                   <MoreHorizOutlinedIcon
                     fontSize="small"
@@ -72,141 +72,141 @@ export default function PopularCard({ isLoading }) {
                 <MenuItem onClick={handleClose}> This Year </MenuItem>
               </Menu>
 
-              <BajajAreaChartCard />
+              <NextMaintenanceCard />
               <Box>
-                <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
+                <Stack direction="row" sx={{ alignItems: 'flex-start', justifyContent: 'space-between' }}>
                   <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                    Bajaj Finery
+                    Software Update
                   </Typography>
                   <Stack direction="row" sx={{ alignItems: 'center' }}>
                     <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                      $1839.00
+                      2025 Dec, 21
                     </Typography>
                     <Avatar
                       variant="rounded"
                       sx={{
-                        width: 16,
-                        height: 16,
+                        width: 40,
+                        height: 40,
                         borderRadius: '5px',
                         bgcolor: 'success.light',
                         color: 'success.dark',
                         ml: 2
                       }}
                     >
-                      <KeyboardArrowUpOutlinedIcon fontSize="small" color="inherit" />
+                      <ComputerIcon fontSize="small" color="inherit" />
                     </Avatar>
                   </Stack>
                 </Stack>
                 <Typography variant="subtitle2" sx={{ color: 'success.dark' }}>
-                  10% Profit
+                  Completed
                 </Typography>
                 <Divider sx={{ my: 1.5 }} />
-                <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
+                <Stack direction="row" sx={{ alignItems: 'flex-start', justifyContent: 'space-between' }}>
                   <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                    TTML
+                    Routine Maintenance
                   </Typography>
                   <Stack direction="row" sx={{ alignItems: 'center' }}>
                     <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                      $100.00
+                      2025 July
                     </Typography>
                     <Avatar
                       variant="rounded"
                       sx={{
-                        width: 16,
-                        height: 16,
+                        width: 40,
+                        height: 40,
                         borderRadius: '5px',
                         bgcolor: 'orange.light',
                         color: 'orange.dark',
                         marginLeft: 1.875
                       }}
                     >
-                      <KeyboardArrowDownOutlinedIcon fontSize="small" color="inherit" />
+                      <EngineeringIcon fontSize="small" color="inherit" />
                     </Avatar>
                   </Stack>
                 </Stack>
                 <Typography variant="subtitle2" sx={{ color: 'orange.dark' }}>
-                  10% loss
+                  Not Completed
                 </Typography>
                 <Divider sx={{ my: 1.5 }} />
-                <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
+                <Stack direction="row" sx={{ alignItems: 'flex-start', justifyContent: 'space-between' }}>
                   <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                    Reliance
+                    Main Maintenance
                   </Typography>
                   <Stack direction="row" sx={{ alignItems: 'center' }}>
                     <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                      $200.00
+                      2025 Jan, 12
                     </Typography>
                     <Avatar
                       variant="rounded"
                       sx={{
-                        width: 16,
-                        height: 16,
+                        width: 40,
+                        height: 40,
                         borderRadius: '5px',
                         bgcolor: 'success.light',
                         color: 'success.dark',
                         ml: 2
                       }}
                     >
-                      <KeyboardArrowUpOutlinedIcon fontSize="small" color="inherit" />
+                      <EngineeringIcon fontSize="small" color="inherit" />
                     </Avatar>
                   </Stack>
                 </Stack>
                 <Typography variant="subtitle2" sx={{ color: 'success.dark' }}>
-                  10% Profit
+                  Completed
                 </Typography>
                 <Divider sx={{ my: 1.5 }} />
-                <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
+                <Stack direction="row" sx={{ alignItems: 'flex-start', justifyContent: 'space-between' }}>
                   <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                    TTML
+                    Captor Replacement
                   </Typography>
                   <Stack direction="row" sx={{ alignItems: 'center' }}>
                     <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                      $189.00
+                      2024 Jun, 21
                     </Typography>
                     <Avatar
                       variant="rounded"
                       sx={{
-                        width: 16,
-                        height: 16,
+                        width: 40,
+                        height: 40,
                         borderRadius: '5px',
-                        bgcolor: 'orange.light',
-                        color: 'orange.dark',
+                        bgcolor: 'success.light',
+                        color: 'success.dark',
                         ml: 2
                       }}
                     >
-                      <KeyboardArrowDownOutlinedIcon fontSize="small" color="inherit" />
+                      <EngineeringIcon fontSize="small" color="inherit" />
                     </Avatar>
                   </Stack>
                 </Stack>
-                <Typography variant="subtitle2" sx={{ color: 'orange.dark' }}>
-                  10% loss
+                <Typography variant="subtitle2" sx={{ color: 'success.dark' }}>
+                  Completed
                 </Typography>
                 <Divider sx={{ my: 1.5 }} />
-                <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
+                <Stack direction="row" sx={{ alignItems: 'flex-start', justifyContent: 'space-between' }}>
                   <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                    Stolon
+                    Routine Maintenance
                   </Typography>
                   <Stack direction="row" sx={{ alignItems: 'center' }}>
                     <Typography variant="subtitle1" sx={{ color: 'inherit' }}>
-                      $189.00
+                      2024 Jan, 16
                     </Typography>
                     <Avatar
                       variant="rounded"
                       sx={{
-                        width: 16,
-                        height: 16,
+                        width: 40,
+                        height: 40,
                         borderRadius: '5px',
-                        bgcolor: 'orange.light',
-                        color: 'orange.dark',
+                        bgcolor: 'success.light',
+                        color: 'success.dark',
                         ml: 2
                       }}
                     >
-                      <KeyboardArrowDownOutlinedIcon fontSize="small" color="inherit" />
+                      <EngineeringIcon fontSize="small" color="inherit" />
                     </Avatar>
                   </Stack>
                 </Stack>
-                <Typography variant="subtitle2" sx={{ color: 'orange.dark' }}>
-                  10% loss
+                <Typography variant="subtitle2" sx={{ color: 'success.dark' }}>
+                  Completed
                 </Typography>
               </Box>
             </Stack>
